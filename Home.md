@@ -8,3 +8,4 @@
 
 ### DB 생성 SQL
 - [DB 생성 SQL](./db_creation_sql)
+- [schema.sql](./db_schema)
