@@ -557,6 +557,10 @@
             "offerPrice": 2344,
             "productImageUrl" : "상품 이미지 url"
         },
+        "offerInfo": {
+            "offerPrice": 3000,
+            "isSelected": false    # 거래 완료 여부
+        }
         "messagePartnerInfo": {
             "nickName": "2",
             "profileImageUrl": null
