@@ -150,7 +150,7 @@
                 "isLiked": false
                 "likeCount" : 0 // Todo
                 "isReviewed" : false // Todo
-                "sellerNickName" : hypeboy // Todo
+                "sellerNickName" : "hypeboy" // Todo
             },
             {
                 "id": 2,
@@ -165,7 +165,9 @@
                 "createdDate": "2021-12-10T14:23:53",
                 "modifiedDate": "2021-12-10T14:23:53",
                 "isLiked": false
-
+                "likeCount" : 0 // Todo
+                "isReviewed" : false // Todo
+                "sellerNickName" : "hypeboy" // Todo
             }
         ],
         "pageInfo": {
